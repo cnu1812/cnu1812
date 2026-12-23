@@ -82,19 +82,23 @@ I’m a **Google Summer of Code organization administrator for Jenkins** and a m
 
 <a href="https://www.youtube.com/watch?v=cRfh1TyfwUc"><img src="./assets/tokyo.svg" width="100%" alt="Watch What Does eBPF Actually Cost? · Open Source Summit Japan 2026" /></a>
 
-- [Reverse Engineering Using LLMs](https://youtu.be/w61lyzqhz7A) · AI_dev Europe 2025
-- [Linux Security with eBPF on Ubuntu](https://youtu.be/B5aM3WP1hNw) · UbuCon Asia 2025
+<a href="https://www.youtube.com/watch?v=aTSpykomY6I"><img src="./assets/bangkok.svg" width="100%" alt="Watch Edge AI Security: Protecting Tiny Models on Tiny Machines · FOSSASIA Summit 2026 · Bangkok" /></a>
+
+<a href="https://youtu.be/w61lyzqhz7A"><img src="./assets/amsterdam.svg" width="100%" alt="Watch Reverse Engineering Using LLMs · AI_dev Europe 2025 · Amsterdam" /></a>
+
+<a href="https://youtu.be/B5aM3WP1hNw"><img src="./assets/kathmandu.svg" width="100%" alt="Watch Linux Security with eBPF on Ubuntu · UbuCon Asia 2025 · Kathmandu" /></a>
+
+<a href="https://youtu.be/rq5U0qOAMYc"><img src="./assets/bengaluru.svg" width="100%" alt="Watch Getting a Head Start in Your Career with Kubernetes · CNCF Bangalore" /></a>
 
 <details>
-<summary><strong>More talks, community work and recognition</strong></summary>
+<summary><strong>Community work, recognition and event archive</strong></summary>
 
-- [FOSSASIA Summit 2026](https://www.youtube.com/live/4dzzzfORqIk) · Bangkok
-- [Getting a Head Start in Your Career with Kubernetes](https://youtu.be/rq5U0qOAMYc) · CNCF Bangalore
 - Mentor at Jenkins GSoC
 - CDF Ambassador (2024–2026) and Awards Officer (2024)
 - Program and content committees at VMUG Connect, eBPF Summit 2024 and cdCon Japan 2023
 - Three-time Dan Kohn Scholarship recipient and three-time AngelHack Coding Challenge winner
 - B.Tech in Computer Science and Engineering (Data Science), Presidency University
+- [FOSSASIA Summit 2026 livestream](https://www.youtube.com/live/4dzzzfORqIk) · Bangkok
 
 </details>
 
