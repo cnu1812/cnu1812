@@ -10,7 +10,7 @@
 
 **I build AI systems that evaluate software. Then I build tests to catch their mistakes.**
 
-At **Hack2skill**, I designed and now run a multi-agent system that reviews hackathon prototypes. Four agents score architecture, scalability, security and performance against a shared rubric. When a score looks off, I use Langfuse to inspect the prompt and response. Redesigning the prompts and pipeline cut **cost per evaluation by about 99%**.
+I designed and now run a multi-agent system that reviews hackathon prototypes. Four agents score architecture, scalability, security and performance against a shared rubric. When a score looks off, I use Langfuse to inspect the prompt and response. Redesigning the prompts and pipeline cut **cost per evaluation by about 99%**.
 
 I’m a core maintainer of the [Jenkins AI chatbot](https://github.com/jenkinsci/resources-ai-chatbot-plugin), a retrieval-augmented assistant for CI/CD. When a build fails, the plugin [finds the relevant log lines](https://github.com/jenkinsci/resources-ai-chatbot-plugin/blob/db69637fc576bc0ceadbbc428a0ca7b8777467b7/chatbot-core/api/tools/log_parser.py#L33), [masks common secrets](https://github.com/jenkinsci/resources-ai-chatbot-plugin/blob/db69637fc576bc0ceadbbc428a0ca7b8777467b7/chatbot-core/api/tools/sanitizer.py#L219) and lets the developer [edit the excerpt](https://github.com/jenkinsci/resources-ai-chatbot-plugin/blob/db69637fc576bc0ceadbbc428a0ca7b8777467b7/docs/chatbot-core/diagnosis-agent.md) before it reaches the model. We [test the answers](https://github.com/jenkinsci/resources-ai-chatbot-plugin/blob/db69637fc576bc0ceadbbc428a0ca7b8777467b7/docs/chatbot-core/eval/llm-as-a-judge.md) against a fixed set of Jenkins questions.
 
@@ -70,7 +70,7 @@ I’m a **Google Summer of Code organization administrator for Jenkins** and a m
 
 - [FOSSASIA Summit 2026](https://www.youtube.com/live/4dzzzfORqIk) · Bangkok
 - [Getting a Head Start in Your Career with Kubernetes](https://youtu.be/rq5U0qOAMYc) · CNCF Bangalore
-- Mentor at Jenkins GSoC and Polaris School of Technology
+- Mentor at Jenkins GSoC 
 - CDF Ambassador (2024–2026) and Awards Officer (2024)
 - Program and content committees at VMUG Connect, eBPF Summit 2024 and cdCon Japan 2023
 - Three-time Dan Kohn Scholarship recipient and three-time AngelHack Coding Challenge winner
