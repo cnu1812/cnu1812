@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="192" viewBox="0 0 820 192" role="img" aria-labelledby="title">
+  <title id="title">Runbooks ranked by cosine similarity of word counts for HTTP 503</title>
+  <style>
+    text {font: 21px Arial, Helvetica, sans-serif}
+    .mono {font: bold 21px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace}
+    .label {font: bold 16px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; letter-spacing: 2px}
+  </style>
+  <rect width="820" height="192" rx="14" fill="#0c1525"/>
+  <path d="M28 54H792M28 116H792" stroke="#26364e"/>
+  <g fill="#9aafc9">
+    <path d="M29 24l7 6-7 6m11 0h9" fill="none" stroke="#7dffdf" stroke-width="2.5"/>
+    <text x="67" y="36" class="label">RUNBOOK TITLE</text>
+    <text x="558" y="36" class="label">COSINE SIMILARITY</text>
+  </g>
+  <g transform="translate(28 86)">
+    <rect width="36" height="36" rx="8" y="-18" fill="#8be8ff" fill-opacity=".13"/>
+    <text class="mono" x="11" y="7" fill="#8be8ff">1</text>
+    <text x="54" y="7" fill="#eef5ff">Checkout API returns HTTP 502 after deploy</text>
+    <rect x="530" y="-7" width="155" height="14" rx="3" fill="#25334a"/>
+    <rect x="530" y="-7" width="132.86" height="14" rx="3" fill="#8be8ff"/>
+    <text class="mono" x="764" y="7" text-anchor="end" fill="#8be8ff">0.857</text>
+  </g>
+  <g transform="translate(28 145)">
+    <rect width="36" height="36" rx="8" y="-18" fill="#c6b7ff" fill-opacity=".13"/>
+    <text class="mono" x="11" y="7" fill="#c6b7ff">2</text>
+    <text x="54" y="7" fill="#eef5ff">HTTP 503 · Checkout service unavailable</text>
+    <rect x="530" y="-7" width="155" height="14" rx="3" fill="#25334a"/>
+    <rect x="530" y="-7" width="78.60" height="14" rx="3" fill="#c6b7ff"/>
+    <text class="mono" x="764" y="7" text-anchor="end" fill="#c6b7ff">0.507</text>
+  </g>
+</svg>
