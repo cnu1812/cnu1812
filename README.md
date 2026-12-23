@@ -1,103 +1,60 @@
-<img src="https://raw.githubusercontent.com/itstommi/itstommi/main/Rainbow.gif" width="100%">
+# Vutukuri Sreenivas
 
-![Keep Flying Higher](https://user-images.githubusercontent.com/75531528/152795705-ffc6022c-6af3-4bad-89bf-c3f74ba9d88c.png)
+**AI Engineer | Agentic AI, RAG, Evaluation and Observability**
 
+Delhi NCR, India
 
-#  Hey There <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px"> I'm [Sreenivas](https://www.linkedin.com/in/v-sreenivas-985088203) !!
+[LinkedIn](https://www.linkedin.com/in/v-sreenivas-985088203) · [X](https://x.com/cnu1812) · [dev.to](https://dev.to/cnu1812) · [Email](mailto:cnu1812@gmail.com)
 
-<a href="https://twitter.com/cnu1812">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"   />
-</a>
+I build production LLM systems: multi-agent orchestration, retrieval-augmented generation, evaluation pipelines and LLM observability. My background in Linux internals, eBPF and Kubernetes shapes how I approach agent infrastructure, with the same attention to reliability, cost and failure handling that production systems demand.
 
-<a href="mailto:cnu1812@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"   />
-</a>
+## Current roles
 
-<a href="https://www.linkedin.com/in/v-sreenivas-985088203">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /> 
- </a> 
-<a href="https://www.dev.to/cnu1812"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
-</br>
+- **AI Engineer, Hack2skill.** I architect and operate a production multi-agent evaluation system, a council of specialist agents for architecture, scalability, security and performance, that scores hackathon prototypes at scale. Prompt and pipeline redesign cut the cost per evaluation by about 99%, and Langfuse tracing ties production traces back into prompt iteration.
+- **Core maintainer, [jenkinsci/resources-ai-chatbot-plugin](https://github.com/jenkinsci/resources-ai-chatbot-plugin).** An LLM-powered RAG assistant for Jenkins covering chunking, embeddings, retrieval and grounded generation over documentation, logs and Git history, plus a self-healing build-failure agent that runs root-cause analysis over pipeline logs and proposes fixes.
+- **Google Summer of Code Organization Admin, Jenkins.** I lead mentor and contributor onboarding and hosted the Jenkins GSoC 2027 mentors kickoff.
+- **Technical Oversight Committee member, Continuous Delivery Foundation.** Elected by the CDF Governing Board, contributing to vendor-neutral guidance on agentic workloads in CI/CD, including agent harness design, sandboxing, tool boundaries and human-in-the-loop approval gates.
+- **Content committee member, VMUG Connect**, reviewing conference proposals.
+- **Mentor, Polaris School of Technology**, mentoring students on open source and Google Summer of Code.
 
-</p>
-<p>
-<img src="https://user-images.githubusercontent.com/75531528/152545832-d214dd8e-ef35-469e-9f76-877b319af27a.gif" width="200" align="right" >
+## Selected work
 
-<!-- ![giphy](https://user-images.githubusercontent.com/75531528/152545832-d214dd8e-ef35-469e-9f76-877b319af27a.gif) -->
+- **Council of agents for hackathon evaluation.** Specialist agents with rubric-linked scoring, auditable outputs and eval-driven prompt iteration, running in production at Hack2skill.
+- **Domain-aligned support triage.** Indexed 48 Excel workbooks and 203,943 evaluation rows into SQLite, aligned and deployed a Llama-3.2-3B model on the Nugen platform, and built a three-agent council with an LLM-as-a-Judge rubric that scored 5.0 out of 5 in live evaluation. The aligned model beat its unaligned base on answer relevance and correctness.
+- **Jenkins RAG assistant and self-healing agent.** Retrieval over docs, logs and Git history for CI/CD troubleshooting, integrated into live Jenkins pipelines with tool calling, retries and end-to-end failure handling.
+- **eBPF Defender.** A network security tool in Go and eBPF processing 1M daily TCP packets, cutting latency by 25% through efficient packet handling.
 
-- 🔭 I’m currently working on Data on kubernetes Project, doing my Bachelors in Computer Science and Engineering currently in my sophomore year.
-- 🌱 I’m currently learning Cloud Native technology
-- 👯 I’m looking to collaborate on Web development and cloud-native projects
-- 💬 Ask me about Web development, kubernetes, open-source, crypto,
-</p>
+## Speaking
 
+I speak regularly on agentic AI, eBPF, Kubernetes and open source, including Open Source Summit Japan, KubeCon Japan, AI_Dev Summit Europe, FOSSASIA, UbuCon Asia and CNCF community events. I hold The Linux Foundation badge for speaking at OSS Japan, ALS and ELC Asia 2026.
 
+- [What Does eBPF Actually Cost?](https://www.youtube.com/watch?v=cRfh1TyfwUc), Open Source Summit Japan 2026, Tokyo
+- [Reverse Engineering Using LLMs](https://youtu.be/w61lyzqhz7A), Linux Foundation
+- [Linux Security with eBPF on Ubuntu](https://youtu.be/B5aM3WP1hNw), UbuCon Asia 2025
+- [FOSSASIA 2026, Bangkok](https://www.youtube.com/live/4dzzzfORqIk)
+- [Getting a Head Start in Your Career with Kubernetes](https://youtu.be/rq5U0qOAMYc), CNCF Bangalore
 
+## Technical focus
 
+- **Agentic systems:** multi-agent orchestration, agent harness design, tool and function calling, Model Context Protocol (MCP), context engineering, memory, retries and failure handling
+- **LLM engineering:** structured outputs, prompt versioning, model routing, caching, streaming, cost and latency optimization, fine-tuning with LoRA and QLoRA
+- **RAG and retrieval:** chunking strategies, embeddings, FAISS, Pinecone, Chroma, pgvector and Qdrant, hybrid search with BM25, reranking, grounded generation
+- **Evaluation and observability:** rubric-based scoring, LLM-as-a-Judge, eval datasets, prompt regression testing, Langfuse, LangSmith, OpenTelemetry, Ragas
+- **Backend and infrastructure:** Python, Go, FastAPI, Docker, Kubernetes, Helm, Jenkins, GitHub Actions, PostgreSQL, Redis, AWS, GCP, Linux internals, eBPF, Prometheus, Grafana
 
-<p align="center">
-  <a href="https://gist.github.com/cnu1812/9a537bc6780036dfa93180c2a0bb9f5f">
-    <img src="https://web.archive.org/web/20091021111500im_/http://www.geocities.com/dyke_write/images/gbook.gif" alt="Click here to sign my guestbook!">
-  </a>
-</p>
+## Education
 
+B.Tech in Computer Science and Engineering (Data Science), Presidency University, 2025.
 
-# 🚀 Tools and Technologies 
+## Recognition
 
-## Languages⚡
-<a href="https://www.java.com/en/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="90" /></a> <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="90"/></a> <a href="https://www.javascript.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="90" /></a> <a href="https://go.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="90" /></a>
+- Continuous Delivery Foundation Ambassador, 2024 to 2026, and Award Officer, 2024
+- Program committees: eBPF Summit 2024, cdCon Japan 2023
+- Dan Kohn Scholarship, three-time recipient
+- AngelHack Coding Challenge, hat-trick winner
 
- 
-## DevOps💙
-<a href= "https://kubernetes.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="90" /></a> <a href="https://www.docker.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="90"/></a> <a href="https://www.jenkins.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" width="90"/></a> <a href="https://git-scm.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="90" /></a> <a href="https://www.linux.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="90" /></a> <a href="https://www.github.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="90"/></a> <a href="https://www.nginx.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="90"/></a>
-   
+## Open to
 
-## 🌌 Web Development
+Conference speaking, mentoring and teaching sessions on agentic AI and open source, and freelance AI engineering projects. The fastest way to reach me is [email](mailto:cnu1812@gmail.com) or [LinkedIn](https://www.linkedin.com/in/v-sreenivas-985088203).
 
- 
-<a href="https://html.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="90"/></a> <a href="https://www.w3.org/Style/CSS/Overview.en.html"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="90" /></a> <a href="https://nodejs.org/en/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" width="90" /></a> <a href="https://reactjs.org/">  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="90"/></a> <a href="https://www.mongodb.com/"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="90" /></a> <a href="https://www.mysql.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="90" /></a>
-
-## Github stats
-![cnu's GitHub stats](https://github-readme-stats.vercel.app/api?username=cnu1812&show_icons=true&theme=tokyonight&hide=stars)
-
-<details open>
- <summary> 😇 <b> Published articles and latest Tweets</b>: </summary>
-
-## Latest Tweets
-<p><a href="https://www.twitter.com/cnu1812"><img src="https://github-readme-twitter-gazf.vercel.app/api?id=cnu1812&amp;layout=wide" alt="github-readme-twitter"></a></p>
-
-# Blog posts
-<!-- BLOG-POST-LIST:START -->
-- [What is DataOps?How can kubernetes help here!](https://dev.to/cnu1812/what-is-dataopshow-can-kubernetes-help-here-4hem)
-- [Report on kubernetes](https://dev.to/cnu1812/report-on-kubernetes-7lg)
-- [INTRO TO KUBERNETES!](https://dev.to/cnu1812/intro-to-kubernetes-55fc)
-- [IS KUBERNETES CERTIFICATION WORTH IT..?](https://dev.to/cnu1812/is-kubernetes-certification-worth-it-gp8)
-- [What is Docker!](https://dev.to/cnu1812/what-is-docker-4jlm)
-<!-- BLOG-POST-LIST:END -->
-
-</details>
-
-<!-- - [What is DataOps?How can kubernetes help here!](https://dev.to/cnu1812/what-is-dataopshow-can-kubernetes-help-here-4hem)
-- [Report on kubernetes](https://dev.to/cnu1812/report-on-kubernetes-7lg)
-- [INTRO TO KUBERNETES!](https://dev.to/cnu1812/intro-to-kubernetes-55fc)
-- [IS KUBERNETES CERTIFICATION WORTH IT..?](https://dev.to/cnu1812/is-kubernetes-certification-worth-it-gp8)
-- [What is Docker!](https://dev.to/cnu1812/what-is-docker-4jlm)
-BLOG-POST-LIST:END -->
-
-<!-- [![Spotify](https://novatorem.vercel.app/api/spotify?background_color=0d1117&border_color=ffffff)](https://open.spotify.com/user/omnitenebris) -->
-
-## 🎧 Spotify listening...
-
-[![Spotify](https://spotify-playing-cnu1812.vercel.app/api/spotify)](https://open.spotify.com/user/cnu)
-
-*If you like the work I am doing. You can*  <a href="https://www.buymeacoffee.com/cnu1812R"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" ></a>
-
-
-
-
-<img src="https://raw.githubusercontent.com/itstommi/itstommi/main/Rainbow.gif" width="100%" height="2px">
-
-
-
-
- 
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=cnu1812&show_icons=true&theme=tokyonight&hide=stars)
