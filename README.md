@@ -2,8 +2,6 @@
 
 **AI Engineer | Agentic AI, RAG, Evaluation and Observability**
 
-Delhi NCR, India
-
 [LinkedIn](https://www.linkedin.com/in/v-sreenivas-985088203) · [X](https://x.com/cnu1812) · [dev.to](https://dev.to/cnu1812) · [Email](mailto:cnu1812@gmail.com)
 
 I build production LLM systems: multi-agent orchestration, retrieval-augmented generation, evaluation pipelines and LLM observability. My background in Linux internals, eBPF and Kubernetes shapes how I approach agent infrastructure, with the same attention to reliability, cost and failure handling that production systems demand.
@@ -44,7 +42,7 @@ I speak regularly on agentic AI, eBPF, Kubernetes and open source, including Ope
 
 ## Education
 
-B.Tech in Computer Science and Engineering (Data Science), Presidency University, 2025.
+B.Tech in Computer Science and Engineering (Data Science), Presidency University.
 
 ## Recognition
 
